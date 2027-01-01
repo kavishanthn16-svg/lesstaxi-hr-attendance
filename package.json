@@ -26,7 +26,6 @@
     "format:check": "prettier --check ."
   },
   "devDependencies": {
-    "@rollup/rollup-win32-x64-msvc": "4.71.1",
     "@types/node": "^22.10.2",
     "caniuse-lite": "^1.0.30001835",
     "concurrently": "^9.1.2",
@@ -35,5 +34,8 @@
     "prettier": "^3.4.2",
     "typescript": "^5.7.2",
     "typescript-eslint": "^8.18.2"
+  },
+  "optionalDependencies": {
+    "@rollup/rollup-win32-x64-msvc": "4.71.1"
   }
 }
