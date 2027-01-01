@@ -145,6 +145,19 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
 
+# Project-local temporary files
+tmp/
+temp/
+*.tmp
+
+# Test and build reports
+test-results/
+reports/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+
 # Astro generated types
 .astro/
 
